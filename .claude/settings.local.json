@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(ls:*)",
+      "Bash(start \"\" \"c:\\\\Users\\\\JeanDeLeon\\\\Desktop\\\\mece12\\\\dashboard.html\")",
+      "Bash(start \"\" \"http://localhost:8080/dashboard.html\")",
+      "WebFetch(domain:www.mecenazgo.gob.do)",
+      "Bash(curl:*)",
+      "Bash(start \"\" \"http://localhost:8081/dashboard.html\")",
+      "WebFetch(domain:cultura.gob.do)",
+      "Bash(python build_dashboard.py:*)",
+      "Bash(python build_informe.py:*)",
+      "Bash(python fix_ortografia.py:*)",
+      "Bash(pip install:*)",
+      "Bash(python -m playwright install:*)",
+      "Bash(python:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

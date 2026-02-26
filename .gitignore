@@ -1,0 +1,29 @@
+# Generated output files (rebuild with python scripts)
+dashboard.html
+informe_ejecutivo.html
+Informe_Ejecutivo_Mecenazgo_2026.pdf
+
+# Generated data files (rebuild with generate_data.py)
+dashboard_data.json
+datos_mecenazgo.json
+datos_mecenazgo_municipios.csv
+datos_mecenazgo_resumen.csv
+datos_mecenazgo_powerbi.csv
+
+# Downloaded page source (not needed)
+mecenazgo_page.html
+
+# Unused/duplicate logos
+logo-cupula.svg
+logo-gob.png
+logo-gobdo.png
+logo-mecenazgo.png
+logo-mecenazgo-mobile.svg
+logo-rd.svg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
